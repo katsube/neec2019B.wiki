@@ -12,8 +12,7 @@
 
 ## 授業概要
 1. シラバス
-    * [AM](syllabus/syllabus_AM.pdf)
-    * [PM](syllabus/syllabus_PM.pdf)
+    * [AM](syllabus/syllabus_AM.pdf) [PM](syllabus/syllabus_PM.pdf)
 1. [[評価方法]]
     * [[対戦ゲーム]]
 1. [[教科書]]
