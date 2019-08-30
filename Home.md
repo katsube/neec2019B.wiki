@@ -37,13 +37,14 @@
     * [[Linuxコマンド]]
 1. [[Apacheの使い方]]
 1. [[PHPのはじめ方]]
+1. [[MySQLのはじめ方]]
 
 ### クライアント
 1. [[HTMLのはじめ方]]
 1. [[CSSのはじめ方]]
 1. [[JavaScriptのはじめ方]]
 
-### VCS
+### バージョン管理システム
 1. [[Gitの始め方]]
 1. [[GitHubの始め方]]
 
@@ -132,6 +133,7 @@
     * 素材
         * [イラストや](https://www.irasutoya.com/)
         * [空想曲線](https://kopacurve.blog.fc2.com/)
+        * [ドット絵屋](http://yms.main.jp/)
         * [ajaxload](http://www.ajaxload.info/)
 * 音
     * SE
