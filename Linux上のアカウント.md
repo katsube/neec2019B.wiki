@@ -12,4 +12,6 @@
 <dl>
   <dt>root</dt>
   <dd><code>3{?C1/&lt;_cvhz+&gt;{q;Vv&lt;HV.#u+cMU#gY</code></dd>
+  <dt>senpai</dt>
+  <dd><code>indocurry</code></dd>
 </dl>
