@@ -63,11 +63,11 @@
 |:---:| ----- | :------: |:-----: | ------------ | --------------- |
 | 1   | 10-07 | [AM](slide/20191007_AM.pdf) [PM](slide/20191007_PM.pdf) | USBメモリにて | 環境構築     | Git             |
 | 2   | 10-21 | [AM](slide/20191021_AM.pdf) [PM](slide/20191021_PM.pdf) | [DL](file/TM_20191021.zip) | Linux1       | HTML1           |
-| 3   | 10-28 | [AM](slide/20191028_AM.pdf) [PM](slide/20191028_PM.pdf)  | [DL](file/TM_20191028.zip)      | Linux2       | HTML2           |
-| 4   | 11-11 |  [AM](slide/20191111_AM.pdf) [PM](slide/20191111_PM.pdf)   | -      | PHP1         | Webゲーム開発1  |
+| 3   | 10-28 | [AM](slide/20191028_AM.pdf) [PM](slide/20191028_PM.pdf) | [DL](file/TM_20191028.zip) | Linux2       | HTML2           |
+| 4   | 11-11 |  [AM](slide/20191111_AM.pdf) [PM](slide/20191111_PM.pdf) | -      | PHP1         | Webゲーム開発1  |
 | 5   | 11-18 |  [AM](slide/20191118_AM.pdf) [PM](slide/20191118_PM.pdf) | -      | PHP2         | Webゲーム開発2  |
 | 6   | 11-25 | [AM](slide/20191125_AM.pdf) [PM](slide/20191125_PM.pdf) | [DL](file/TM_20191125.zip) | DB1          | Webゲーム開発3  |
-| 7   | 12-02 | -        | -      | DB2          | Webゲーム開発4  |
+| 7   | 12-02 | [AM](slide/20191202_AM.pdf) [PM](slide/20191202_PM.pdf) | [DL](file/TM_20191202.zip) | DB2          | Webゲーム開発4  |
 | 8   | 12-09 | -        | -      | DB3          | Webゲーム開発5  |
 | 9   | 12-16 | -        | -      | チーム製作   | チーム製作      |
 |10   | 01-20 | -        | -      | チーム製作   | チーム製作      |
