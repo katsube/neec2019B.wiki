@@ -79,7 +79,7 @@
 
 | 回  | 日付  | 内容            | PDF     | 
 |:---:| ----- | --------------- | :-----: | 
-| 1   | 11-18 | Linux/Gi  t     | [DL](check/check_1st.pdf) |
+| 1   | 11-18 | Linux/Git       | [DL](check/check_1st.pdf) |
 | 2   | 12-02 | HTML/CSS/JS     | [DL](check/check_2nd.pdf) |
 | 3   | 12-16 | PHP/DB/ネットワーク用語 | - |
 
