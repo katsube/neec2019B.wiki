@@ -17,11 +17,12 @@ RESTful APIを用いたWebゲームを作成しましょう。
 
 | #   | 内容         | DL         | PDF       | 提出有無 |
 | --- | ------------ | ---------- | --------- | ------- |
-| 1   | 企画書       | [DL](file/team/sheet-plan.zip) | [PDF](file/team/sheet-plan.pdf) | **★提出★** |
-| 2   | 画面仕様     | [DL](file/team/spec-gamen.zip) | [PDF](file/team/spec-gamen.pdf) | 任意 |
-| 3   | API仕様      | [DL](file/team/spec-api.zip) | [PDF](file/team/spec-api.pdf) | 任意 |
-| 4   | テーブル設計 | [DL](file/team/spec-table.zip) | [PDF](file/team/spec-table.pdf) | 任意 |
-| 5   | 発表内容     | [DL](file/team/sheet-presen.zip) | [PDF](file/team/sheet-presen.pdf) | **★提出★** |
+| 1   | ワークフロー | [DL](file/team/workflow.zip) | [PDF](file/team/workflow.pdf) | 不要 |
+| 2   | 企画書       | [DL](file/team/sheet-plan.zip) | [PDF](file/team/sheet-plan.pdf) | **★必須★** |
+| 3   | 画面仕様     | [DL](file/team/spec-gamen.zip) | [PDF](file/team/spec-gamen.pdf) | 任意 |
+| 4   | API仕様      | [DL](file/team/spec-api.zip) | [PDF](file/team/spec-api.pdf) | 任意 |
+| 5   | テーブル設計 | [DL](file/team/spec-table.zip) | [PDF](file/team/spec-table.pdf) | 任意 |
+| 6   | 発表内容     | [DL](file/team/sheet-presen.zip) | [PDF](file/team/sheet-presen.pdf) | **★必須★** |
 
 ## 課題内容
 ### 目的
