@@ -20,6 +20,7 @@ RESTful APIを用いたWebゲームを作成しましょう。
 | 企画書       | [DL](file/team/sheet-plan.zip) | [PDF](file/team/sheet-plan.pdf) |
 | 画面仕様     | [DL](file/team/spec-gamen.zip) | [PDF](file/team/spec-gamen.pdf) |
 | API仕様      | [DL](file/team/spec-api.zip) | [PDF](file/team/spec-api.pdf) |
+| テーブル仕様 | [DL](file/team/spec-table.zip) | [PDF](file/team/spec-table.pdf) |
 | 発表内容     | [DL](file/team/sheet-presen.zip) | [PDF](file/team/sheet-presen.pdf) | 
 
 ## 課題内容
