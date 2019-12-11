@@ -12,6 +12,16 @@ RESTful APIを用いたWebゲームを作成しましょう。
 ## チーム
 ※建設予定地
 
+## 用紙
+チーム開発時の入力シートがデータで欲しい場合は以下からDLしてください。
+
+| 内容         | DL         | PDF       |
+| ------------ | ---------- | --------- |
+| 企画書       | [DL](file/team/sheet-plan.zip) | [PDF](file/team/sheet-plan.pdf) |
+| 画面仕様     | [DL](file/team/spec-gamen.zip) | [PDF](file/team/spec-gamen.pdf) |
+| API仕様      | [DL](file/team/spec-api.zip) | [PDF](file/team/spec-api.pdf) |
+| 発表内容     | [DL](file/team/sheet-presen.zip) | [PDF](file/team/sheet-presen.pdf) | 
+
 ## 課題内容
 ### 目的
 1. RESTful APIを使用したサーバ・クライアント方式の開発手法の学習
