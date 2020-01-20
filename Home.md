@@ -130,7 +130,7 @@
 ### 素材
 * 画像
     * キャラデータなど
-        * [ジュエルセイバー](http://www.jewel-s.jp/download/)
+        * <strike>[ジュエルセイバー](http://www.jewel-s.jp/download/)</strike> [ジュエルセイバー再配布](https://note.com/cokota/n/n410b3c73ccd2)
         * [ゆるドラシル](http://yurudora.com/tkool/)
     * 背景
         * [きまぐれアフター](https://k-after.at.webry.info/)
