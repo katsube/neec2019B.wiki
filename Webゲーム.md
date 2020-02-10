@@ -13,17 +13,17 @@ RESTful APIを用いたWebゲームを作成しましょう。
 
 |  # | チーム名 | タイトル | 概要 |
 | --- | --- | --- | --- |
-|  1 | メケスポチョモランマクカチコ餅巾着ポリプロピレン.html | [サイコパス診断](https://github.com/KentaroShibayama/teamZento) |  |
-|  2 | あややさんチーム | - | - |
+|  1 | メケスポチョモランマクカチコ餅巾着ポリプロピレン.html | [サイコパス診断](https://github.com/KentaroShibayama/teamZento) | 自分のサイコパス度を測る診断 |
+|  2 | あややさんチーム | - ★ | - |
 |  3 | ピンボール騎空士 | [ガチャブル](https://github.com/tomago6/GachaBlue) | 戦うキャラをガチャで引く |
-|  4 | お前も鳥ィィィ！ | てとりす | 君が取りになるなら、俺は、俺も鳥になる！ by ヨナバシュタ |
-|  5 | 5班 | クイズゲーム | クイズゲーム |
+|  4 | お前も鳥ィィィ！ | てとりす ★ | 君が取りになるなら、俺は、俺も鳥になる！ by ヨナバシュタ |
+|  5 | 5班 | [クイズゲーム](https://github.com/Kirito568/team05) | クイズゲーム |
 |  6 | 6班 | [しりとり](https://github.com/naporitanOmega/TeamQuiz) | しりとり |
 |  7 | A.L.F. Production | [Formula Dice](https://github.com/AnCochocolat/FormulaDice) | 双六 |
-|  8 | 8 | 無人島からの脱出 | - |
-|  9 | - | ※すごろく | - |
-|  10 | 個人制作やっぱつれえわ… | オセロ（仮） | - |
-|  11 | チーム9.5（仮） | カタン | - |
+|  8 | 8 | [無人島からの脱出](https://github.com/itokanade/Team8) | 脱出ゲーム |
+|  9 | nine | [Sugoroku](https://github.com/TanabeTakuya/Sugoroku) | すごろく |
+|  10 | 個人班01 | オンライン対戦オセロを作りたかった ★ | Socket.ioがエラーでインストールできずに詰んだ話 |
+|  11 | チーム9.5 | [カタン](https://github.com/tktk2104/Catan) | ボードゲーム「カタン」の簡易移植 |
 
 
 ## 用紙
