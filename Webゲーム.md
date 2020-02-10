@@ -22,7 +22,7 @@ RESTful APIを用いたWebゲームを作成しましょう。
 |  7 | A.L.F. Production | [Formula Dice](https://github.com/AnCochocolat/FormulaDice) | 双六 |
 |  8 | 8 | [無人島からの脱出](https://github.com/itokanade/Team8) | 脱出ゲーム |
 |  9 | nine | [Sugoroku](https://github.com/TanabeTakuya/Sugoroku) | すごろく |
-|  10 | 個人班01 | オンライン対戦オセロを作りたかった ★ | Socket.ioがエラーでインストールできずに詰んだ話 |
+|  10 | 個人班01 | [オンライン対戦オセロを作りたかった](https://github.com/AvanRX/BusinessSkill/tree/othello/othello) | Socket.ioがエラーでインストールできずに詰んだ話 |
 |  11 | チーム9.5 | [カタン](https://github.com/tktk2104/Catan) | ボードゲーム「カタン」の簡易移植 |
 
 
