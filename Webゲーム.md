@@ -14,7 +14,7 @@ RESTful APIを用いたWebゲームを作成しましょう。
 |  # | チーム名 | タイトル | 概要 |
 | --- | --- | --- | --- |
 |  1 | メケスポチョモランマクカチコ餅巾着ポリプロピレン.html | [サイコパス診断](https://github.com/KentaroShibayama/teamZento) | 自分のサイコパス度を測る診断 |
-|  2 | あややさんチーム | - ★ | - |
+|  2 | あややさんチーム | [※](https://github.com/takahashi-8neec/TotalScoreGame) | - |
 |  3 | ピンボール騎空士 | [ガチャブル](https://github.com/tomago6/GachaBlue) | 戦うキャラをガチャで引く |
 |  4 | お前も鳥ィィィ！ | てとりす ★ | 君が取りになるなら、俺は、俺も鳥になる！ by ヨナバシュタ |
 |  5 | 5班 | [クイズゲーム](https://github.com/Kirito568/team05) | クイズゲーム |
